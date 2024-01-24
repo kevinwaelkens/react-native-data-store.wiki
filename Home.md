@@ -21,7 +21,7 @@ npm install react-native-data-store
 
 Method | Description | Parameters | Returns
 -- | -- | -- | --
-[readDataStoreValue](reading-data-from-the-data-store) | Reads a value from the data store for a given key. | key: string | Promise<string>
+[readDataStoreValue](#reading-data-from-the-data-store) | Reads a value from the data store for a given key. | key: string | Promise<string>
 [writeDataStoreValue](#writing-data-to-the-data-store) | Writes a value to the data store for a given key. | key: string, value: string | Promise<string>
 [clearDataStoreValue](#clearing-a-specific-value-from-the-data-store) | Clears a specific value from the data store for a key. | key: string | Promise<string>
 [clearDataStore](#clearing-the-entire-data-store) | Clears the entire data store, removing all values. | | Promise<string>
